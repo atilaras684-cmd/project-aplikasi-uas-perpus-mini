@@ -17,21 +17,17 @@ Aplikasi Perpustakaan Mini adalah program berbasis terminal sederhana untuk menc
 * **Pengembalian Buku :** Mengubah status buku dari Dipinjam kembali menjadi Tersedia.
 
 ## Mockup
-### Menu Utama
-![](Screenshot-2026-12-02-112232.png)
-### Tambah data buku
-![](Screenshot-2026-12-02-112258.png)
-### Ubah data buku
-![](Screenshot-2026-12-02-112315.png)
-### Hapus data buku
-![](Screenshot-2026-12-02-112332.png)
-### Peminjaman buku
-![](Screenshot-2026-12-02-112603.png)
-### Pengembaliaan buku
-![](Screenshot-2026-12-02-112618.png)
+### Login
+![](FigmaLogin.png)
+### Beranda
+![](FigmaBeranda.png)
+### Detail Buku
+![](FigmaDetailBuku.png)
+### Peminjaman
+![](FigmaPeminjaman.png)
 
 ## USE CASE DIAGRAM
-![](use-case.png)
+![](UseCaseDiagram.png)
 
 ## Output
-![](output-py.png)
+![](OutputUas.png)
